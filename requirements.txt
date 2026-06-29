@@ -1,0 +1,9 @@
+torch
+
+datasets
+
+tokenizers
+
+transformers
+
+tensorboard
